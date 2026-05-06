@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Font Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Press+Start+2P&family=Rajdhani:wght@400;600;700&family=Quantico:wght@400;700&family=Oxanium:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: sans-serif;
+    background: #1a1a2e;
+    color: #eee;
+    padding: 2rem;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .subtitle {
+    text-align: center;
+    opacity: 0.6;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: #16213e;
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 2px solid #0f3460;
+  }
+
+  .font-name {
+    font-size: 1rem;
+    opacity: 0.5;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #0f3460;
+    padding-bottom: 0.5rem;
+  }
+
+  .preview-box {
+    width: 100%;
+    height: 160px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #0f3460;
+    margin-bottom: 1rem;
+  }
+
+  .preview-box.go { background: #e94560; }
+
+  .preview-msg { font-weight: 700; }
+  .preview-sub { opacity: 0.7; margin-top: 0.3rem; font-size: 0.8rem; }
+
+  .preview-stats {
+    display: flex;
+    justify-content: space-around;
+    font-size: 0.8rem;
+  }
+
+  .preview-stats span { display: block; font-weight: 700; font-size: 1.3rem; margin-top: 2px; }
+
+  /* Font classes */
+  .font-orbitron     { font-family: 'Orbitron', sans-serif; }
+  .font-pressstart   { font-family: 'Press Start 2P', sans-serif; }
+  .font-rajdhani     { font-family: 'Rajdhani', sans-serif; }
+  .font-quantico     { font-family: 'Quantico', sans-serif; }
+  .font-oxanium      { font-family: 'Oxanium', sans-serif; }
+</style>
+</head>
+<body>
+<h1>Reaction Timer Font Preview</h1>
+<p class="subtitle">Each card shows the font applied to a mini version of the game UI</p>
+
+<div class="grid">
+
+  <div class="card font-orbitron">
+    <div class="font-name">Orbitron</div>
+    <div class="preview-box go">
+      <div class="preview-msg" style="font-size:1.2rem;">PRESS NOW!</div>
+      <div class="preview-sub">React fast!</div>
+    </div>
+    <div class="preview-stats">
+      <div class="preview-stat">Last <span>187 ms</span></div>
+      <div class="preview-stat">Best <span>142 ms</span></div>
+      <div class="preview-stat">Avg <span>203 ms</span></div>
+    </div>
+  </div>
+
+  <div class="card font-pressstart">
+    <div class="font-name">Press Start 2P</div>
+    <div class="preview-box go">
+      <div class="preview-msg" style="font-size:0.75rem;">PRESS NOW!</div>
+      <div class="preview-sub">React fast!</div>
+    </div>
+    <div class="preview-stats">
+      <div class="preview-stat">Last <span>187 ms</span></div>
+      <div class="preview-stat">Best <span>142 ms</span></div>
+      <div class="preview-stat">Avg <span>203 ms</span></div>
+    </div>
+  </div>
+
+  <div class="card font-rajdhani">
+    <div class="font-name">Rajdhani</div>
+    <div class="preview-box go">
+      <div class="preview-msg" style="font-size:1.4rem;">PRESS NOW!</div>
+      <div class="preview-sub">React fast!</div>
+    </div>
+    <div class="preview-stats">
+      <div class="preview-stat">Last <span>187 ms</span></div>
+      <div class="preview-stat">Best <span>142 ms</span></div>
+      <div class="preview-stat">Avg <span>203 ms</span></div>
+    </div>
+  </div>
+
+  <div class="card font-quantico">
+    <div class="font-name">Quantico</div>
+    <div class="preview-box go">
+      <div class="preview-msg" style="font-size:1.4rem;">PRESS NOW!</div>
+      <div class="preview-sub">React fast!</div>
+    </div>
+    <div class="preview-stats">
+      <div class="preview-stat">Last <span>187 ms</span></div>
+      <div class="preview-stat">Best <span>142 ms</span></div>
+      <div class="preview-stat">Avg <span>203 ms</span></div>
+    </div>
+  </div>
+
+  <div class="card font-oxanium">
+    <div class="font-name">Oxanium</div>
+    <div class="preview-box go">
+      <div class="preview-msg" style="font-size:1.3rem;">PRESS NOW!</div>
+      <div class="preview-sub">React fast!</div>
+    </div>
+    <div class="preview-stats">
+      <div class="preview-stat">Last <span>187 ms</span></div>
+      <div class="preview-stat">Best <span>142 ms</span></div>
+      <div class="preview-stat">Avg <span>203 ms</span></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
